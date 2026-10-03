@@ -1,0 +1,7 @@
+Pillow>=10.0
+
+[:platform_system == "Windows"]
+comtypes>=1.4
+
+[dev]
+pytest>=8
